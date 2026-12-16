@@ -3,9 +3,9 @@
   "leagueName": "2026 NFL League",
   "leagueKey": "nfl.l.529714",
   "season": "2026",
-  "currentWeek": 14,
+  "currentWeek": 15,
   "isFinished": false,
-  "lastUpdated": "2026-12-10T03:53:48.468Z",
+  "lastUpdated": "2026-12-16T06:18:35.117Z",
   "payouts": {
     "weeklyPrize": 20,
     "weeklyPrizeWeeks": 14,
@@ -30,11 +30,11 @@
       "duesPaid": true,
       "rank": 1,
       "wins": 11,
-      "losses": 2,
+      "losses": 3,
       "ties": 0,
-      "pointsFor": 1951.32,
+      "pointsFor": 2106.76,
       "logoUrl": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/6f88ebe129b54e21e3f594aaf502d9e31b81caf8683e37ae104565bc09f4c285.jpg",
-      "waiverPriority": 8,
+      "waiverPriority": 9,
       "weeklyWins": 3,
       "weeklyCash": 60,
       "placementCash": 0,
@@ -59,31 +59,31 @@
           "yahooPlayerId": "33413"
         },
         {
-          "name": "Emmett Johnson",
+          "name": "RJ Harvey",
           "position": "RB",
           "primaryPosition": "RB",
-          "nflTeam": "KC",
+          "nflTeam": "DEN",
           "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/F5QaG0gDxVg5LW4WnIqe3w--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08192026/42796.png",
-          "yahooPlayerId": "42796"
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/aAqi80yyrSD1W2OGK.E8Kg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08132026/41845.1.png",
+          "yahooPlayerId": "41845"
         },
         {
-          "name": "Mike Evans",
+          "name": "Jaxon Smith-Njigba",
           "position": "WR",
           "primaryPosition": "WR",
-          "nflTeam": "SF",
+          "nflTeam": "SEA",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/WH5iLZg9SOqbBd5cLeHEbw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08072026/40041.1.png",
+          "yahooPlayerId": "40041"
+        },
+        {
+          "name": "CeeDee Lamb",
+          "position": "WR",
+          "primaryPosition": "WR",
+          "nflTeam": "DAL",
           "status": "Q",
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/p0VIf5c2cdr0EjVuJakKvw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08242026/27535.1.png",
-          "yahooPlayerId": "27535"
-        },
-        {
-          "name": "Malachi Fields",
-          "position": "WR",
-          "primaryPosition": "WR",
-          "nflTeam": "NYG",
-          "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/v4J4alpRGcF0W0SuzyBKJw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08202026/42696.1.png",
-          "yahooPlayerId": "42696"
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/sBp9juMSUtYIa4b6zogEcw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08132026/32687.1.png",
+          "yahooPlayerId": "32687"
         },
         {
           "name": "T.J. Hockenson",
@@ -95,13 +95,31 @@
           "yahooPlayerId": "31840"
         },
         {
-          "name": "Jaxon Smith-Njigba",
+          "name": "Mike Evans",
           "position": "W/R/T",
           "primaryPosition": "WR",
-          "nflTeam": "SEA",
+          "nflTeam": "SF",
+          "status": "Q",
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/p0VIf5c2cdr0EjVuJakKvw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08242026/27535.1.png",
+          "yahooPlayerId": "27535"
+        },
+        {
+          "name": "Emmett Johnson",
+          "position": "BN",
+          "primaryPosition": "RB",
+          "nflTeam": "KC",
           "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/WH5iLZg9SOqbBd5cLeHEbw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08072026/40041.1.png",
-          "yahooPlayerId": "40041"
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/F5QaG0gDxVg5LW4WnIqe3w--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08192026/42796.png",
+          "yahooPlayerId": "42796"
+        },
+        {
+          "name": "Malachi Fields",
+          "position": "BN",
+          "primaryPosition": "WR",
+          "nflTeam": "NYG",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/v4J4alpRGcF0W0SuzyBKJw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08202026/42696.1.png",
+          "yahooPlayerId": "42696"
         },
         {
           "name": "Kaelon Black",
@@ -117,9 +135,18 @@
           "position": "BN",
           "primaryPosition": "RB",
           "nflTeam": "MIA",
-          "status": "Q",
+          "status": "D",
           "photoUrl": "https://s.yimg.com/iu/api/res/1.2/eDlltI2Ax54R1N2.iy6UoQ--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08272025/41969.png",
           "yahooPlayerId": "41969"
+        },
+        {
+          "name": "Brenton Strange",
+          "position": "BN",
+          "primaryPosition": "TE",
+          "nflTeam": "JAX",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/gio_oOkx1ksBzSMFDiV3tg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08182026/40078.1.png",
+          "yahooPlayerId": "40078"
         },
         {
           "name": "Quinshon Judkins",
@@ -131,42 +158,6 @@
           "yahooPlayerId": "41821"
         },
         {
-          "name": "CeeDee Lamb",
-          "position": "BN",
-          "primaryPosition": "WR",
-          "nflTeam": "DAL",
-          "status": "Q",
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/sBp9juMSUtYIa4b6zogEcw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08132026/32687.1.png",
-          "yahooPlayerId": "32687"
-        },
-        {
-          "name": "RJ Harvey",
-          "position": "BN",
-          "primaryPosition": "RB",
-          "nflTeam": "DEN",
-          "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/aAqi80yyrSD1W2OGK.E8Kg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08132026/41845.1.png",
-          "yahooPlayerId": "41845"
-        },
-        {
-          "name": "AJ Barner",
-          "position": "BN",
-          "primaryPosition": "TE",
-          "nflTeam": "SEA",
-          "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/Wr1Bgel5GpnJJrIrkAYTxg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08112026/41001.1.png",
-          "yahooPlayerId": "41001"
-        },
-        {
-          "name": "James Conner",
-          "position": "IR",
-          "primaryPosition": "RB",
-          "nflTeam": "ARI",
-          "status": "IR-R",
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/VvouR5zIp2p7TTmo0s59aw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08052026/30218.1.png",
-          "yahooPlayerId": "30218"
-        },
-        {
           "name": "Cam Little",
           "position": "K",
           "primaryPosition": "K",
@@ -176,13 +167,13 @@
           "yahooPlayerId": "41062"
         },
         {
-          "name": "Ravens",
+          "name": "Bengals",
           "position": "DEF",
           "primaryPosition": "DEF",
-          "nflTeam": "BAL",
+          "nflTeam": "CIN",
           "status": null,
-          "photoUrl": "https://s.yimg.com/lq/i/us/sp/v/nfl/teams/1/50x50w/bal_2.gif",
-          "yahooPlayerId": "100033"
+          "photoUrl": "https://s.yimg.com/lq/i/us/sp/v/nfl/teams/1/50x50w/cin_2.gif",
+          "yahooPlayerId": "100004"
         }
       ]
     },
@@ -194,10 +185,10 @@
       "draftPosition": 1,
       "duesPaid": true,
       "rank": 2,
-      "wins": 8,
+      "wins": 9,
       "losses": 5,
       "ties": 0,
-      "pointsFor": 1718.16,
+      "pointsFor": 1871.24,
       "logoUrl": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/25199198912_af85e7dc8e.png",
       "waiverPriority": 5,
       "weeklyWins": 1,
@@ -206,13 +197,13 @@
       "totalCash": 20,
       "roster": [
         {
-          "name": "Jayden Daniels",
+          "name": "Justin Herbert",
           "position": "QB",
           "primaryPosition": "QB",
-          "nflTeam": "WAS",
-          "status": "Q",
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/CQnydoRKTgjiOU.ERkugfQ--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08252026/40896.1.png",
-          "yahooPlayerId": "40896"
+          "nflTeam": "LAC",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/qf14p8LyYMZ5KPeEVUAQ1Q--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/09092026/32676.1.png",
+          "yahooPlayerId": "32676"
         },
         {
           "name": "Jahmyr Gibbs",
@@ -228,7 +219,7 @@
           "position": "RB",
           "primaryPosition": "RB",
           "nflTeam": "CHI",
-          "status": "Q",
+          "status": null,
           "photoUrl": "https://s.yimg.com/iu/api/res/1.2/UEDVsA6XOLm0yRT1kxN65Q--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08122026/32705.1.png",
           "yahooPlayerId": "32705"
         },
@@ -251,8 +242,17 @@
           "yahooPlayerId": "33477"
         },
         {
-          "name": "Travis Kelce",
+          "name": "Brock Bowers",
           "position": "TE",
+          "primaryPosition": "TE",
+          "nflTeam": "LV",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/2BDzPCSW.w29RpeJ.Sw.bw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08192026/40878.2.png",
+          "yahooPlayerId": "40878"
+        },
+        {
+          "name": "Travis Kelce",
+          "position": "W/R/T",
           "primaryPosition": "TE",
           "nflTeam": "KC",
           "status": null,
@@ -260,13 +260,40 @@
           "yahooPlayerId": "26686"
         },
         {
+          "name": "Rico Dowdle",
+          "position": "BN",
+          "primaryPosition": "RB",
+          "nflTeam": "PIT",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/ywTo2aUjogCZOwXb2d4J.Q--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08242026/33100.1.png",
+          "yahooPlayerId": "33100"
+        },
+        {
+          "name": "Isiah Pacheco",
+          "position": "BN",
+          "primaryPosition": "RB",
+          "nflTeam": "DET",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/vLslJ2bie_7n0d5aUsKzZA--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08132026/34207.1.png",
+          "yahooPlayerId": "34207"
+        },
+        {
           "name": "Jakobi Meyers",
-          "position": "W/R/T",
+          "position": "BN",
           "primaryPosition": "WR",
           "nflTeam": "JAX",
           "status": null,
           "photoUrl": "https://s.yimg.com/iu/api/res/1.2/LqmyofMYNUEds8U.CevMgg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08182026/32231.1.png",
           "yahooPlayerId": "32231"
+        },
+        {
+          "name": "Jayden Daniels",
+          "position": "BN",
+          "primaryPosition": "QB",
+          "nflTeam": "WAS",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/CQnydoRKTgjiOU.ERkugfQ--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08252026/40896.1.png",
+          "yahooPlayerId": "40896"
         },
         {
           "name": "Garrett Wilson",
@@ -278,24 +305,6 @@
           "yahooPlayerId": "33965"
         },
         {
-          "name": "Brock Bowers",
-          "position": "BN",
-          "primaryPosition": "TE",
-          "nflTeam": "LV",
-          "status": "Q",
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/2BDzPCSW.w29RpeJ.Sw.bw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08192026/40878.2.png",
-          "yahooPlayerId": "40878"
-        },
-        {
-          "name": "Rico Dowdle",
-          "position": "BN",
-          "primaryPosition": "RB",
-          "nflTeam": "PIT",
-          "status": "Q",
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/ywTo2aUjogCZOwXb2d4J.Q--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08242026/33100.1.png",
-          "yahooPlayerId": "33100"
-        },
-        {
           "name": "Keenan Allen",
           "position": "BN",
           "primaryPosition": "WR",
@@ -305,26 +314,8 @@
           "yahooPlayerId": "26699"
         },
         {
-          "name": "Fernando Mendoza",
-          "position": "BN",
-          "primaryPosition": "QB",
-          "nflTeam": "LV",
-          "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/Aw8CV31YFi6gWuvf3X2vlA--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08212026/42623.1.png",
-          "yahooPlayerId": "42623"
-        },
-        {
-          "name": "Dominic Zvada",
-          "position": "K",
-          "primaryPosition": "K",
-          "nflTeam": "NYG",
-          "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/_35DOxAz91P_W_EDJckFcA--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08202026/43171.1.png",
-          "yahooPlayerId": "43171"
-        },
-        {
           "name": "Chase McLaughlin",
-          "position": "BN",
+          "position": "K",
           "primaryPosition": "K",
           "nflTeam": "TB",
           "status": null,
@@ -332,169 +323,13 @@
           "yahooPlayerId": "32417"
         },
         {
-          "name": "Chiefs",
-          "position": "BN",
-          "primaryPosition": "DEF",
-          "nflTeam": "KC",
-          "status": null,
-          "photoUrl": "https://s.yimg.com/lq/i/us/sp/v/nfl/teams/1/50x50w/kan.gif",
-          "yahooPlayerId": "100012"
-        }
-      ]
-    },
-    {
-      "teamKey": "470.l.529714.t.9",
-      "fantasyHelperTeamId": "9",
-      "name": "Launch Play VJ",
-      "manager": "VJ",
-      "draftPosition": 3,
-      "duesPaid": true,
-      "rank": 3,
-      "wins": 8,
-      "losses": 5,
-      "ties": 0,
-      "pointsFor": 1682.46,
-      "logoUrl": "https://s.yimg.com/ep/cx/blendr/v2/image-gold-y-medal-png_1721174761440.png",
-      "waiverPriority": 1,
-      "weeklyWins": 2,
-      "weeklyCash": 40,
-      "placementCash": 0,
-      "totalCash": 40,
-      "roster": [
-        {
-          "name": "Joe Milton",
-          "position": "QB",
-          "primaryPosition": "QB",
-          "nflTeam": "PHI",
-          "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/WiKmYtMqMcKl3l4ndK2xSQ--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/11192026/41060.5.png",
-          "yahooPlayerId": "41060"
-        },
-        {
-          "name": "Rhamondre Stevenson",
-          "position": "RB",
-          "primaryPosition": "RB",
-          "nflTeam": "NE",
-          "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/HK04kawluEOXeR62foha3g--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08192026/33508.1.png",
-          "yahooPlayerId": "33508"
-        },
-        {
-          "name": "Ameer Abdullah",
-          "position": "RB",
-          "primaryPosition": "RB",
-          "nflTeam": "JAX",
-          "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/mKTReYbRIE5PauYq1UuQYA--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08182026/28442.1.png",
-          "yahooPlayerId": "28442"
-        },
-        {
-          "name": "Ja'Marr Chase",
-          "position": "WR",
-          "primaryPosition": "WR",
-          "nflTeam": "CIN",
-          "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/8DFQtQd4gJsvWGpzq0rbag--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08122026/33393.1.png",
-          "yahooPlayerId": "33393"
-        },
-        {
-          "name": "Carnell Tate",
-          "position": "WR",
-          "primaryPosition": "WR",
-          "nflTeam": "TEN",
-          "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/k9TrMbXiaW_YxKds95cjag--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08242026/42626.1.png",
-          "yahooPlayerId": "42626"
-        },
-        {
-          "name": "Kyle Pitts Sr.",
-          "position": "TE",
-          "primaryPosition": "TE",
-          "nflTeam": "ATL",
-          "status": "Q",
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/oXa30OfMZKt5hdoFxa2qeg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08252026/33392.1.png",
-          "yahooPlayerId": "33392"
-        },
-        {
-          "name": "KC Concepcion Jr.",
-          "position": "W/R/T",
-          "primaryPosition": "WR",
-          "nflTeam": "CLE",
-          "status": "Q",
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/hiQScgAqjz9rvRk_yQdxcg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08132026/42646.1.png",
-          "yahooPlayerId": "42646"
-        },
-        {
-          "name": "Emanuel Wilson",
-          "position": "BN",
-          "primaryPosition": "RB",
-          "nflTeam": "SEA",
-          "status": "Q",
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/uwIAfAUBowK9fnRyNL9IAw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08112026/40707.1.png",
-          "yahooPlayerId": "40707"
-        },
-        {
-          "name": "Ashton Jeanty",
-          "position": "BN",
-          "primaryPosition": "RB",
-          "nflTeam": "LV",
-          "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/k2bG2c3Hj.AqkE8fsH7VQw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/07282025/41791.png",
-          "yahooPlayerId": "41791"
-        },
-        {
-          "name": "Derrick Henry",
-          "position": "BN",
-          "primaryPosition": "RB",
-          "nflTeam": "BAL",
-          "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/OwHwpsZEkLgy3PwDzhfnAQ--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08112026/29279.1.png",
-          "yahooPlayerId": "29279"
-        },
-        {
-          "name": "Colston Loveland",
-          "position": "BN",
-          "primaryPosition": "TE",
-          "nflTeam": "CHI",
-          "status": "O",
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/4OWJA89uWT_AgmMrHcSkUQ--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08122026/41795.1.png",
-          "yahooPlayerId": "41795"
-        },
-        {
-          "name": "Tee Higgins",
-          "position": "BN",
-          "primaryPosition": "WR",
-          "nflTeam": "CIN",
-          "status": "Q",
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/tnaQRYhrRk4F6NEhfyierg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08122026/32703.1.png",
-          "yahooPlayerId": "32703"
-        },
-        {
-          "name": "Deebo Samuel Sr.",
-          "position": "BN",
-          "primaryPosition": "WR",
-          "nflTeam": "SF",
-          "status": "Q",
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/9RqRBnThuWM8nmEJ73i5MA--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/10062026/31868.1.png",
-          "yahooPlayerId": "31868"
-        },
-        {
-          "name": "Tyler Bass",
-          "position": "K",
-          "primaryPosition": "K",
-          "nflTeam": "BUF",
-          "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/RhsZAPR8MYuc0mUwDV1Otg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08122026/32858.1.png",
-          "yahooPlayerId": "32858"
-        },
-        {
-          "name": "Vikings",
+          "name": "Jaguars",
           "position": "DEF",
           "primaryPosition": "DEF",
-          "nflTeam": "MIN",
+          "nflTeam": "JAX",
           "status": null,
-          "photoUrl": "https://s.yimg.com/xe/ipt/50x50w.6.gif",
-          "yahooPlayerId": "100016"
+          "photoUrl": "https://s.yimg.com/xe/ipt/50x50w.3.gif",
+          "yahooPlayerId": "100030"
         }
       ]
     },
@@ -505,17 +340,17 @@
       "manager": "ashok",
       "draftPosition": 9,
       "duesPaid": true,
-      "rank": 4,
-      "wins": 7,
+      "rank": 3,
+      "wins": 8,
       "losses": 6,
       "ties": 0,
-      "pointsFor": 1788.44,
+      "pointsFor": 1966.42,
       "logoUrl": "https://s.yimg.com/ep/cx/blendr/v2/image-helmet-1-png_1721176614976.png",
       "waiverPriority": 3,
-      "weeklyWins": 1,
-      "weeklyCash": 20,
+      "weeklyWins": 2,
+      "weeklyCash": 40,
       "placementCash": 0,
-      "totalCash": 20,
+      "totalCash": 40,
       "roster": [
         {
           "name": "Jordan Love",
@@ -554,20 +389,20 @@
           "yahooPlayerId": "33500"
         },
         {
-          "name": "Devaughn Vele",
+          "name": "George Pickens",
           "position": "WR",
           "primaryPosition": "WR",
-          "nflTeam": "NO",
+          "nflTeam": "DAL",
           "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/qlp8za7nKkeS6lvP_O8qdg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08202026/41097.1.png",
-          "yahooPlayerId": "41097"
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/tL4TO41aAirHrtd5rFiVBg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08072025/34007.png",
+          "yahooPlayerId": "34007"
         },
         {
           "name": "Harold Fannin Jr.",
           "position": "TE",
           "primaryPosition": "TE",
           "nflTeam": "CLE",
-          "status": "Q",
+          "status": null,
           "photoUrl": "https://s.yimg.com/iu/api/res/1.2/JwOZzpNOcx7X.3gWJWdGHg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08062025/41877.png",
           "yahooPlayerId": "41877"
         },
@@ -581,13 +416,22 @@
           "yahooPlayerId": "40075"
         },
         {
-          "name": "George Pickens",
+          "name": "Devaughn Vele",
           "position": "BN",
           "primaryPosition": "WR",
-          "nflTeam": "DAL",
+          "nflTeam": "NO",
           "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/tL4TO41aAirHrtd5rFiVBg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08072025/34007.png",
-          "yahooPlayerId": "34007"
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/qlp8za7nKkeS6lvP_O8qdg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08202026/41097.1.png",
+          "yahooPlayerId": "41097"
+        },
+        {
+          "name": "Cam Ward",
+          "position": "BN",
+          "primaryPosition": "QB",
+          "nflTeam": "TEN",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/N0PoWr99nz6T_G4n46dfeA--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08252026/41786.1.png",
+          "yahooPlayerId": "41786"
         },
         {
           "name": "Kirk Cousins",
@@ -606,15 +450,6 @@
           "status": null,
           "photoUrl": "https://s.yimg.com/iu/api/res/1.2/PghAktupcNVLfkjAyCUacQ--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08152025/30295.png",
           "yahooPlayerId": "30295"
-        },
-        {
-          "name": "Cam Ward",
-          "position": "BN",
-          "primaryPosition": "QB",
-          "nflTeam": "TEN",
-          "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/N0PoWr99nz6T_G4n46dfeA--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08252026/41786.1.png",
-          "yahooPlayerId": "41786"
         },
         {
           "name": "Matthew Stafford",
@@ -673,6 +508,162 @@
       ]
     },
     {
+      "teamKey": "470.l.529714.t.9",
+      "fantasyHelperTeamId": "9",
+      "name": "Launch Play VJ",
+      "manager": "VJ",
+      "draftPosition": 3,
+      "duesPaid": true,
+      "rank": 4,
+      "wins": 8,
+      "losses": 6,
+      "ties": 0,
+      "pointsFor": 1797.22,
+      "logoUrl": "https://s.yimg.com/ep/cx/blendr/v2/image-gold-y-medal-png_1721174761440.png",
+      "waiverPriority": 1,
+      "weeklyWins": 2,
+      "weeklyCash": 40,
+      "placementCash": 0,
+      "totalCash": 40,
+      "roster": [
+        {
+          "name": "Bo Nix",
+          "position": "QB",
+          "primaryPosition": "QB",
+          "nflTeam": "DEN",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/3YuKds1ZJjg51OHa8OArCg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08132026/40875.1.png",
+          "yahooPlayerId": "40875"
+        },
+        {
+          "name": "Rhamondre Stevenson",
+          "position": "RB",
+          "primaryPosition": "RB",
+          "nflTeam": "NE",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/HK04kawluEOXeR62foha3g--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08192026/33508.1.png",
+          "yahooPlayerId": "33508"
+        },
+        {
+          "name": "Ashton Jeanty",
+          "position": "RB",
+          "primaryPosition": "RB",
+          "nflTeam": "LV",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/k2bG2c3Hj.AqkE8fsH7VQw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/07282025/41791.png",
+          "yahooPlayerId": "41791"
+        },
+        {
+          "name": "Ja'Marr Chase",
+          "position": "WR",
+          "primaryPosition": "WR",
+          "nflTeam": "CIN",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/8DFQtQd4gJsvWGpzq0rbag--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08122026/33393.1.png",
+          "yahooPlayerId": "33393"
+        },
+        {
+          "name": "Carnell Tate",
+          "position": "WR",
+          "primaryPosition": "WR",
+          "nflTeam": "TEN",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/k9TrMbXiaW_YxKds95cjag--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08242026/42626.1.png",
+          "yahooPlayerId": "42626"
+        },
+        {
+          "name": "Kyle Pitts Sr.",
+          "position": "TE",
+          "primaryPosition": "TE",
+          "nflTeam": "ATL",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/oXa30OfMZKt5hdoFxa2qeg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08252026/33392.1.png",
+          "yahooPlayerId": "33392"
+        },
+        {
+          "name": "Tee Higgins",
+          "position": "W/R/T",
+          "primaryPosition": "WR",
+          "nflTeam": "CIN",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/tnaQRYhrRk4F6NEhfyierg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08122026/32703.1.png",
+          "yahooPlayerId": "32703"
+        },
+        {
+          "name": "KC Concepcion Jr.",
+          "position": "BN",
+          "primaryPosition": "WR",
+          "nflTeam": "CLE",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/hiQScgAqjz9rvRk_yQdxcg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08132026/42646.1.png",
+          "yahooPlayerId": "42646"
+        },
+        {
+          "name": "Ameer Abdullah",
+          "position": "BN",
+          "primaryPosition": "RB",
+          "nflTeam": "JAX",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/mKTReYbRIE5PauYq1UuQYA--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08182026/28442.1.png",
+          "yahooPlayerId": "28442"
+        },
+        {
+          "name": "Emanuel Wilson",
+          "position": "BN",
+          "primaryPosition": "RB",
+          "nflTeam": "SEA",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/uwIAfAUBowK9fnRyNL9IAw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08112026/40707.1.png",
+          "yahooPlayerId": "40707"
+        },
+        {
+          "name": "Derrick Henry",
+          "position": "BN",
+          "primaryPosition": "RB",
+          "nflTeam": "BAL",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/OwHwpsZEkLgy3PwDzhfnAQ--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08112026/29279.1.png",
+          "yahooPlayerId": "29279"
+        },
+        {
+          "name": "Colston Loveland",
+          "position": "BN",
+          "primaryPosition": "TE",
+          "nflTeam": "CHI",
+          "status": "O",
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/4OWJA89uWT_AgmMrHcSkUQ--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08122026/41795.1.png",
+          "yahooPlayerId": "41795"
+        },
+        {
+          "name": "Deebo Samuel Sr.",
+          "position": "BN",
+          "primaryPosition": "WR",
+          "nflTeam": "SF",
+          "status": "Q",
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/9RqRBnThuWM8nmEJ73i5MA--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/10062026/31868.1.png",
+          "yahooPlayerId": "31868"
+        },
+        {
+          "name": "Tyler Bass",
+          "position": "K",
+          "primaryPosition": "K",
+          "nflTeam": "BUF",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/RhsZAPR8MYuc0mUwDV1Otg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08122026/32858.1.png",
+          "yahooPlayerId": "32858"
+        },
+        {
+          "name": "Vikings",
+          "position": "DEF",
+          "primaryPosition": "DEF",
+          "nflTeam": "MIN",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/xe/ipt/50x50w.6.gif",
+          "yahooPlayerId": "100016"
+        }
+      ]
+    },
+    {
       "teamKey": "470.l.529714.t.7",
       "fantasyHelperTeamId": "7",
       "name": "Bear Claw",
@@ -680,25 +671,25 @@
       "draftPosition": 10,
       "duesPaid": true,
       "rank": 5,
-      "wins": 6,
+      "wins": 7,
       "losses": 7,
       "ties": 0,
-      "pointsFor": 1705.72,
+      "pointsFor": 1845.48,
       "logoUrl": "https://s.yimg.com/ep/cx/blendr/v2/image-wolf-2-png_1721175962789.png",
-      "waiverPriority": 7,
+      "waiverPriority": 6,
       "weeklyWins": 2,
       "weeklyCash": 40,
       "placementCash": 0,
       "totalCash": 40,
       "roster": [
         {
-          "name": "C.J. Stroud",
+          "name": "Dak Prescott",
           "position": "QB",
           "primaryPosition": "QB",
-          "nflTeam": "HOU",
+          "nflTeam": "DAL",
           "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/J2IyiVCB6Fs4XracSm3V5A--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08142026/40030.2.png",
-          "yahooPlayerId": "40030"
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/7qieJGO_VZyuf0v74QNeEg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08132026/29369.1.png",
+          "yahooPlayerId": "29369"
         },
         {
           "name": "James Cook III",
@@ -710,20 +701,20 @@
           "yahooPlayerId": "34019"
         },
         {
-          "name": "Jaylen Warren",
+          "name": "Chase Brown",
           "position": "RB",
           "primaryPosition": "RB",
-          "nflTeam": "PIT",
+          "nflTeam": "CIN",
           "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/aeLJ6CcF9iHNAnYV3xe0YA--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08242026/34447.1.png",
-          "yahooPlayerId": "34447"
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/ybmXLgb43ePXwalSnaelLw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08122026/40196.1.png",
+          "yahooPlayerId": "40196"
         },
         {
           "name": "Christian Watson",
           "position": "WR",
           "primaryPosition": "WR",
           "nflTeam": "GB",
-          "status": "Q",
+          "status": null,
           "photoUrl": "https://s.yimg.com/iu/api/res/1.2/zdZ4n05lF0SOcdt4FXNbRw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08142026/33989.3.png",
           "yahooPlayerId": "33989"
         },
@@ -737,8 +728,44 @@
           "yahooPlayerId": "40039"
         },
         {
-          "name": "Tyler Warren",
+          "name": "Cade Otton",
           "position": "TE",
+          "primaryPosition": "TE",
+          "nflTeam": "TB",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/Z8Wss_th35VcbERBRqxlOg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08242026/34062.1.png",
+          "yahooPlayerId": "34062"
+        },
+        {
+          "name": "Matthew Golden",
+          "position": "W/R/T",
+          "primaryPosition": "WR",
+          "nflTeam": "GB",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/aw7YkgM1GuypR0QPgCdxFA--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08142026/41808.1.png",
+          "yahooPlayerId": "41808"
+        },
+        {
+          "name": "C.J. Stroud",
+          "position": "BN",
+          "primaryPosition": "QB",
+          "nflTeam": "HOU",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/J2IyiVCB6Fs4XracSm3V5A--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08142026/40030.2.png",
+          "yahooPlayerId": "40030"
+        },
+        {
+          "name": "Jaylen Warren",
+          "position": "BN",
+          "primaryPosition": "RB",
+          "nflTeam": "PIT",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/aeLJ6CcF9iHNAnYV3xe0YA--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08242026/34447.1.png",
+          "yahooPlayerId": "34447"
+        },
+        {
+          "name": "Tyler Warren",
+          "position": "BN",
           "primaryPosition": "TE",
           "nflTeam": "IND",
           "status": null,
@@ -746,47 +773,11 @@
           "yahooPlayerId": "41799"
         },
         {
-          "name": "Matthew Golden",
-          "position": "W/R/T",
-          "primaryPosition": "WR",
-          "nflTeam": "GB",
-          "status": "Q",
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/aw7YkgM1GuypR0QPgCdxFA--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08142026/41808.1.png",
-          "yahooPlayerId": "41808"
-        },
-        {
-          "name": "Chase Brown",
-          "position": "BN",
-          "primaryPosition": "RB",
-          "nflTeam": "CIN",
-          "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/ybmXLgb43ePXwalSnaelLw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08122026/40196.1.png",
-          "yahooPlayerId": "40196"
-        },
-        {
-          "name": "Dak Prescott",
-          "position": "BN",
-          "primaryPosition": "QB",
-          "nflTeam": "DAL",
-          "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/7qieJGO_VZyuf0v74QNeEg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08132026/29369.1.png",
-          "yahooPlayerId": "29369"
-        },
-        {
-          "name": "Parker Washington",
-          "position": "BN",
-          "primaryPosition": "WR",
-          "nflTeam": "JAX",
-          "status": "Q",
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/X77XymjeUdDCpWFiI0lOtw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08182026/40234.1.png",
-          "yahooPlayerId": "40234"
-        },
-        {
           "name": "Bhayshul Tuten",
           "position": "BN",
           "primaryPosition": "RB",
           "nflTeam": "JAX",
-          "status": "Q",
+          "status": null,
           "photoUrl": "https://s.yimg.com/iu/api/res/1.2/SRCXwZGkVsSbMwKupYpvLw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08182026/41900.1.png",
           "yahooPlayerId": "41900"
         },
@@ -800,13 +791,13 @@
           "yahooPlayerId": "40126"
         },
         {
-          "name": "Shedeur Sanders",
+          "name": "Parker Washington",
           "position": "BN",
-          "primaryPosition": "QB",
-          "nflTeam": "CLE",
-          "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/DbOqp3QIWSzqfo5cpkgmXQ--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08062025/41930.png",
-          "yahooPlayerId": "41930"
+          "primaryPosition": "WR",
+          "nflTeam": "JAX",
+          "status": "Q",
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/X77XymjeUdDCpWFiI0lOtw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08182026/40234.1.png",
+          "yahooPlayerId": "40234"
         },
         {
           "name": "Matt Gay",
@@ -818,343 +809,13 @@
           "yahooPlayerId": "31977"
         },
         {
-          "name": "Bears",
+          "name": "Steelers",
           "position": "DEF",
           "primaryPosition": "DEF",
-          "nflTeam": "CHI",
+          "nflTeam": "PIT",
           "status": null,
-          "photoUrl": "https://s.yimg.com/lq/i/us/sp/v/nfl/teams/1/50x50w/chi.gif",
-          "yahooPlayerId": "100003"
-        }
-      ]
-    },
-    {
-      "teamKey": "470.l.529714.t.1",
-      "fantasyHelperTeamId": "1",
-      "name": "Nabers Gonna Nab",
-      "manager": "Jr Nani",
-      "draftPosition": 8,
-      "duesPaid": true,
-      "rank": 6,
-      "wins": 6,
-      "losses": 7,
-      "ties": 0,
-      "pointsFor": 1631.86,
-      "logoUrl": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/6e5997253c0b0342c68963cfb02cc31b9cae71e0b549b81ff2387e1e162c4727.png",
-      "waiverPriority": 4,
-      "weeklyWins": 2,
-      "weeklyCash": 40,
-      "placementCash": 0,
-      "totalCash": 40,
-      "roster": [
-        {
-          "name": "Patrick Mahomes",
-          "position": "QB",
-          "primaryPosition": "QB",
-          "nflTeam": "KC",
-          "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/.W3ZQBDoQG_ZvIlbaJbUqg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08192026/30123.png",
-          "yahooPlayerId": "30123"
-        },
-        {
-          "name": "Christian McCaffrey",
-          "position": "RB",
-          "primaryPosition": "RB",
-          "nflTeam": "SF",
-          "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/hidp2GbL3wMTfnQeMjwvnw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08242026/30121.1.png",
-          "yahooPlayerId": "30121"
-        },
-        {
-          "name": "Josh Jacobs",
-          "position": "RB",
-          "primaryPosition": "RB",
-          "nflTeam": "GB",
-          "status": "Q",
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/iCoq42m.6mMZL544UDDUMQ--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08142026/31856.3.png",
-          "yahooPlayerId": "31856"
-        },
-        {
-          "name": "Justin Jefferson",
-          "position": "WR",
-          "primaryPosition": "WR",
-          "nflTeam": "MIN",
-          "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/JF1Q3UluAPM6YajgyY.MjA--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08192026/32692.1.png",
-          "yahooPlayerId": "32692"
-        },
-        {
-          "name": "Emeka Egbuka",
-          "position": "WR",
-          "primaryPosition": "WR",
-          "nflTeam": "TB",
-          "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/oa3IjOXHfHvlhvd8L3dGYQ--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08242026/41804.1.png",
-          "yahooPlayerId": "41804"
-        },
-        {
-          "name": "George Kittle",
-          "position": "TE",
-          "primaryPosition": "TE",
-          "nflTeam": "SF",
-          "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/bz8CzByPT.XVa.jFd.6aDg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08242026/30259.1.png",
-          "yahooPlayerId": "30259"
-        },
-        {
-          "name": "Jacory Croskey-Merritt",
-          "position": "W/R/T",
-          "primaryPosition": "RB",
-          "nflTeam": "WAS",
-          "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/OyiNPym5zFBeEVu4nQO05w--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08252026/42010.1.png",
-          "yahooPlayerId": "42010"
-        },
-        {
-          "name": "Malik Nabers",
-          "position": "BN",
-          "primaryPosition": "WR",
-          "nflTeam": "NYG",
-          "status": "Q",
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/Df0fqJ37.bWIf7UIcdW35g--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/09092025/40899.png",
-          "yahooPlayerId": "40899"
-        },
-        {
-          "name": "Stefon Diggs",
-          "position": "BN",
-          "primaryPosition": "WR",
-          "nflTeam": "WAS",
-          "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/2jXx5MZN2eJU2odJvRk8VQ--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/09022026/28534.2.png",
-          "yahooPlayerId": "28534"
-        },
-        {
-          "name": "Breece Hall",
-          "position": "BN",
-          "primaryPosition": "RB",
-          "nflTeam": "NYJ",
-          "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/hHpTYsLBJEJYOLfU1Fer1Q--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08212026/33991.1.png",
-          "yahooPlayerId": "33991"
-        },
-        {
-          "name": "Braelon Allen",
-          "position": "BN",
-          "primaryPosition": "RB",
-          "nflTeam": "NYJ",
-          "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/44krz6SBfyvO2QoseAeVCQ--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08212026/40981.1.png",
-          "yahooPlayerId": "40981"
-        },
-        {
-          "name": "Josh Cameron",
-          "position": "BN",
-          "primaryPosition": "WR",
-          "nflTeam": "JAX",
-          "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/qLrsNoCOJdTLu4pKr.oOTQ--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08182026/42813.1.png",
-          "yahooPlayerId": "42813"
-        },
-        {
-          "name": "Woody Marks",
-          "position": "BN",
-          "primaryPosition": "RB",
-          "nflTeam": "HOU",
-          "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/YmBtiLg_3bZPt6c51A6Ngg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08142026/41902.2.png",
-          "yahooPlayerId": "41902"
-        },
-        {
-          "name": "Will Reichard",
-          "position": "K",
-          "primaryPosition": "K",
-          "nflTeam": "MIN",
-          "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/raWX2nlQ5byL7dpG1YPu1w--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08192026/41093.1.png",
-          "yahooPlayerId": "41093"
-        },
-        {
-          "name": "Buccaneers",
-          "position": "DEF",
-          "primaryPosition": "DEF",
-          "nflTeam": "TB",
-          "status": null,
-          "photoUrl": "https://s.yimg.com/lq/i/us/sp/v/nfl/teams/1/50x50w/tam.gif",
-          "yahooPlayerId": "100027"
-        }
-      ]
-    },
-    {
-      "teamKey": "470.l.529714.t.6",
-      "fantasyHelperTeamId": "6",
-      "name": "4th Down Sagar",
-      "manager": "Sagar",
-      "draftPosition": 5,
-      "duesPaid": true,
-      "rank": 7,
-      "wins": 6,
-      "losses": 7,
-      "ties": 0,
-      "pointsFor": 1618.7,
-      "logoUrl": "https://s.yimg.com/ep/cx/blendr/v2/image-y-letterman-jacket-png_1721175177806.png",
-      "waiverPriority": 9,
-      "weeklyWins": 0,
-      "weeklyCash": 0,
-      "placementCash": 0,
-      "totalCash": 0,
-      "roster": [
-        {
-          "name": "Brock Purdy",
-          "position": "QB",
-          "primaryPosition": "QB",
-          "nflTeam": "SF",
-          "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/v43spyTnux57VJwfxJgwkg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08242026/34218.1.png",
-          "yahooPlayerId": "34218"
-        },
-        {
-          "name": "Blake Corum",
-          "position": "RB",
-          "primaryPosition": "RB",
-          "nflTeam": "LAR",
-          "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/VMUSaW4q_.UehllmRZwFXA--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08252025/40962.png",
-          "yahooPlayerId": "40962"
-        },
-        {
-          "name": "Kyren Williams",
-          "position": "RB",
-          "primaryPosition": "RB",
-          "nflTeam": "LAR",
-          "status": "Q",
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/4Zm8cAtYPpfXJusJwXTSQg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08252025/34120.png",
-          "yahooPlayerId": "34120"
-        },
-        {
-          "name": "Khalil Shakir",
-          "position": "WR",
-          "primaryPosition": "WR",
-          "nflTeam": "BUF",
-          "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/Fj2mXlA7NkAYE8UQ0ENHpQ--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08122026/34104.1.png",
-          "yahooPlayerId": "34104"
-        },
-        {
-          "name": "Konata Mumpfield",
-          "position": "WR",
-          "primaryPosition": "WR",
-          "nflTeam": "LAR",
-          "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/IQ73LpU3qlOGbLdLq0vf3w--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08192026/42035.2.png",
-          "yahooPlayerId": "42035"
-        },
-        {
-          "name": "Tyler Higbee",
-          "position": "TE",
-          "primaryPosition": "TE",
-          "nflTeam": "LAR",
-          "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/GZ9speLuFccJgRF2H7HPyQ--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08192026/29344.2.png",
-          "yahooPlayerId": "29344"
-        },
-        {
-          "name": "Tre Tucker",
-          "position": "W/R/T",
-          "primaryPosition": "WR",
-          "nflTeam": "LV",
-          "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/wg_NeTOTnqxCVac3AUfBGw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08192026/40114.2.png",
-          "yahooPlayerId": "40114"
-        },
-        {
-          "name": "Trey McBride",
-          "position": "BN",
-          "primaryPosition": "TE",
-          "nflTeam": "ARI",
-          "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/QX9EaUKzZi_04dPcWOdP7A--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08052026/34010.1.png",
-          "yahooPlayerId": "34010"
-        },
-        {
-          "name": "Caleb Douglas",
-          "position": "BN",
-          "primaryPosition": "WR",
-          "nflTeam": "MIA",
-          "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/drpU_fdv.iExZvFQnA9v1Q--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08192026/42697.2.png",
-          "yahooPlayerId": "42697"
-        },
-        {
-          "name": "Mack Hollins",
-          "position": "BN",
-          "primaryPosition": "WR",
-          "nflTeam": "NE",
-          "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/7fUjZSIoKY9cMpRZmJ0sOg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08212025/30231.png",
-          "yahooPlayerId": "30231"
-        },
-        {
-          "name": "Cam Skattebo",
-          "position": "BN",
-          "primaryPosition": "RB",
-          "nflTeam": "NYG",
-          "status": "Q",
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/5C0WxNfiXvtIcIHk86i4EA--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08202026/41922.1.png",
-          "yahooPlayerId": "41922"
-        },
-        {
-          "name": "Jack Bech",
-          "position": "BN",
-          "primaryPosition": "WR",
-          "nflTeam": "LV",
-          "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/JLHU1b4OCbnPDVi1vjqVqA--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08072025/41843.png",
-          "yahooPlayerId": "41843"
-        },
-        {
-          "name": "Brandon Aiyuk",
-          "position": "BN",
-          "primaryPosition": "WR",
-          "nflTeam": "WAS",
-          "status": "NA",
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/nTnOM7PAz7X7KFuRiQzVNw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/11252026/32695.1.png",
-          "yahooPlayerId": "32695"
-        },
-        {
-          "name": "A.J. Brown",
-          "position": "IR",
-          "primaryPosition": "WR",
-          "nflTeam": "NE",
-          "status": "IR",
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/Leb8ZAI2V3gAyK1JvopPMg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08192026/31883.1.png",
-          "yahooPlayerId": "31883"
-        },
-        {
-          "name": "Puka Nacua",
-          "position": "IR",
-          "primaryPosition": "WR",
-          "nflTeam": "LAR",
-          "status": "IR",
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/ScG6X1txLlmgHXWOsHYFzg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08192026/40168.2.png",
-          "yahooPlayerId": "40168"
-        },
-        {
-          "name": "Spencer Shrader",
-          "position": "K",
-          "primaryPosition": "K",
-          "nflTeam": "IND",
-          "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/pzI21uP6FhtQsAS.x2NLUA--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08142026/41499.1.png",
-          "yahooPlayerId": "41499"
-        },
-        {
-          "name": "Browns",
-          "position": "DEF",
-          "primaryPosition": "DEF",
-          "nflTeam": "CLE",
-          "status": null,
-          "photoUrl": "https://s.yimg.com/lq/i/us/sp/v/nfl/teams/1/50x50w/cle.gif",
-          "yahooPlayerId": "100005"
+          "photoUrl": "https://s.yimg.com/lq/i/us/sp/v/nfl/teams/1/50x50w/pit.gif",
+          "yahooPlayerId": "100023"
         }
       ]
     },
@@ -1165,13 +826,13 @@
       "manager": "Dhru",
       "draftPosition": 4,
       "duesPaid": true,
-      "rank": 8,
-      "wins": 6,
+      "rank": 6,
+      "wins": 7,
       "losses": 7,
       "ties": 0,
-      "pointsFor": 1581.9,
+      "pointsFor": 1743.34,
       "logoUrl": "https://s.yimg.com/ba/images/0b1f460050e00e1e111684e9d5376c881ac2dbc7c1e17370b1e39984e5e89f51.png",
-      "waiverPriority": 6,
+      "waiverPriority": 10,
       "weeklyWins": 0,
       "weeklyCash": 0,
       "placementCash": 0,
@@ -1214,13 +875,13 @@
           "yahooPlayerId": "40908"
         },
         {
-          "name": "Pat Bryant",
+          "name": "Chris Olave",
           "position": "WR",
           "primaryPosition": "WR",
-          "nflTeam": "DEN",
+          "nflTeam": "NO",
           "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/_GFpkuWbLPYf9ek_mu791w--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08132026/41860.1.png",
-          "yahooPlayerId": "41860"
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/LU_EjbVkQPNC7pNEvkf6PA--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08202026/33966.1.png",
+          "yahooPlayerId": "33966"
         },
         {
           "name": "Sam LaPorta",
@@ -1241,13 +902,13 @@
           "yahooPlayerId": "32711"
         },
         {
-          "name": "Chris Olave",
+          "name": "Pat Bryant",
           "position": "BN",
           "primaryPosition": "WR",
-          "nflTeam": "NO",
+          "nflTeam": "DEN",
           "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/LU_EjbVkQPNC7pNEvkf6PA--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08202026/33966.1.png",
-          "yahooPlayerId": "33966"
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/_GFpkuWbLPYf9ek_mu791w--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08132026/41860.1.png",
+          "yahooPlayerId": "41860"
         },
         {
           "name": "DJ Moore",
@@ -1263,7 +924,7 @@
           "position": "BN",
           "primaryPosition": "QB",
           "nflTeam": "JAX",
-          "status": null,
+          "status": "Q",
           "photoUrl": "https://s.yimg.com/iu/api/res/1.2/pdL0oUN6aHME_5HpUxmz_A--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08182026/33389.1.png",
           "yahooPlayerId": "33389"
         },
@@ -1286,22 +947,13 @@
           "yahooPlayerId": "40048"
         },
         {
-          "name": "Jordan Mason",
+          "name": "Woody Marks",
           "position": "BN",
           "primaryPosition": "RB",
-          "nflTeam": "MIN",
-          "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/Kj_YpmnK_Kt47Ey7h47seg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08192026/34320.1.png",
-          "yahooPlayerId": "34320"
-        },
-        {
-          "name": "David Montgomery",
-          "position": "IR",
-          "primaryPosition": "RB",
           "nflTeam": "HOU",
-          "status": "IR",
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/hN80sQ635x90TiKS2KvZZA--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08142026/31905.2.png",
-          "yahooPlayerId": "31905"
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/YmBtiLg_3bZPt6c51A6Ngg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08142026/41902.2.png",
+          "yahooPlayerId": "41902"
         },
         {
           "name": "Ka'imi Fairbairn",
@@ -1324,6 +976,327 @@
       ]
     },
     {
+      "teamKey": "470.l.529714.t.1",
+      "fantasyHelperTeamId": "1",
+      "name": "Nabers Gonna Nab",
+      "manager": "Jr Nani",
+      "draftPosition": 8,
+      "duesPaid": true,
+      "rank": 7,
+      "wins": 6,
+      "losses": 8,
+      "ties": 0,
+      "pointsFor": 1753.48,
+      "logoUrl": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/6e5997253c0b0342c68963cfb02cc31b9cae71e0b549b81ff2387e1e162c4727.png",
+      "waiverPriority": 4,
+      "weeklyWins": 2,
+      "weeklyCash": 40,
+      "placementCash": 0,
+      "totalCash": 40,
+      "roster": [
+        {
+          "name": "Patrick Mahomes",
+          "position": "QB",
+          "primaryPosition": "QB",
+          "nflTeam": "KC",
+          "status": "Q",
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/.W3ZQBDoQG_ZvIlbaJbUqg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08192026/30123.png",
+          "yahooPlayerId": "30123"
+        },
+        {
+          "name": "Christian McCaffrey",
+          "position": "RB",
+          "primaryPosition": "RB",
+          "nflTeam": "SF",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/hidp2GbL3wMTfnQeMjwvnw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08242026/30121.1.png",
+          "yahooPlayerId": "30121"
+        },
+        {
+          "name": "Dylan Sampson",
+          "position": "RB",
+          "primaryPosition": "RB",
+          "nflTeam": "CLE",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/9HSyRQta.SZJEqrU6.0eVA--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08062025/41907.png",
+          "yahooPlayerId": "41907"
+        },
+        {
+          "name": "Justin Jefferson",
+          "position": "WR",
+          "primaryPosition": "WR",
+          "nflTeam": "MIN",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/JF1Q3UluAPM6YajgyY.MjA--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08192026/32692.1.png",
+          "yahooPlayerId": "32692"
+        },
+        {
+          "name": "Malik Nabers",
+          "position": "WR",
+          "primaryPosition": "WR",
+          "nflTeam": "NYG",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/Df0fqJ37.bWIf7UIcdW35g--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/09092025/40899.png",
+          "yahooPlayerId": "40899"
+        },
+        {
+          "name": "George Kittle",
+          "position": "TE",
+          "primaryPosition": "TE",
+          "nflTeam": "SF",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/bz8CzByPT.XVa.jFd.6aDg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08242026/30259.1.png",
+          "yahooPlayerId": "30259"
+        },
+        {
+          "name": "Josh Jacobs",
+          "position": "W/R/T",
+          "primaryPosition": "RB",
+          "nflTeam": "GB",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/iCoq42m.6mMZL544UDDUMQ--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08142026/31856.3.png",
+          "yahooPlayerId": "31856"
+        },
+        {
+          "name": "Jacory Croskey-Merritt",
+          "position": "BN",
+          "primaryPosition": "RB",
+          "nflTeam": "WAS",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/OyiNPym5zFBeEVu4nQO05w--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08252026/42010.1.png",
+          "yahooPlayerId": "42010"
+        },
+        {
+          "name": "Emeka Egbuka",
+          "position": "BN",
+          "primaryPosition": "WR",
+          "nflTeam": "TB",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/oa3IjOXHfHvlhvd8L3dGYQ--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08242026/41804.1.png",
+          "yahooPlayerId": "41804"
+        },
+        {
+          "name": "Stefon Diggs",
+          "position": "BN",
+          "primaryPosition": "WR",
+          "nflTeam": "WAS",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/2jXx5MZN2eJU2odJvRk8VQ--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/09022026/28534.2.png",
+          "yahooPlayerId": "28534"
+        },
+        {
+          "name": "Breece Hall",
+          "position": "BN",
+          "primaryPosition": "RB",
+          "nflTeam": "NYJ",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/hHpTYsLBJEJYOLfU1Fer1Q--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08212026/33991.1.png",
+          "yahooPlayerId": "33991"
+        },
+        {
+          "name": "Braelon Allen",
+          "position": "BN",
+          "primaryPosition": "RB",
+          "nflTeam": "NYJ",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/44krz6SBfyvO2QoseAeVCQ--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08212026/40981.1.png",
+          "yahooPlayerId": "40981"
+        },
+        {
+          "name": "Will Reichard",
+          "position": "K",
+          "primaryPosition": "K",
+          "nflTeam": "MIN",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/raWX2nlQ5byL7dpG1YPu1w--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08192026/41093.1.png",
+          "yahooPlayerId": "41093"
+        },
+        {
+          "name": "Buccaneers",
+          "position": "DEF",
+          "primaryPosition": "DEF",
+          "nflTeam": "TB",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/lq/i/us/sp/v/nfl/teams/1/50x50w/tam.gif",
+          "yahooPlayerId": "100027"
+        }
+      ]
+    },
+    {
+      "teamKey": "470.l.529714.t.6",
+      "fantasyHelperTeamId": "6",
+      "name": "4th Down Sagar",
+      "manager": "Sagar",
+      "draftPosition": 5,
+      "duesPaid": true,
+      "rank": 8,
+      "wins": 6,
+      "losses": 8,
+      "ties": 0,
+      "pointsFor": 1723.78,
+      "logoUrl": "https://s.yimg.com/ep/cx/blendr/v2/image-y-letterman-jacket-png_1721175177806.png",
+      "waiverPriority": 7,
+      "weeklyWins": 0,
+      "weeklyCash": 0,
+      "placementCash": 0,
+      "totalCash": 0,
+      "roster": [
+        {
+          "name": "Brock Purdy",
+          "position": "QB",
+          "primaryPosition": "QB",
+          "nflTeam": "SF",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/v43spyTnux57VJwfxJgwkg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08242026/34218.1.png",
+          "yahooPlayerId": "34218"
+        },
+        {
+          "name": "Blake Corum",
+          "position": "RB",
+          "primaryPosition": "RB",
+          "nflTeam": "LAR",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/VMUSaW4q_.UehllmRZwFXA--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08252025/40962.png",
+          "yahooPlayerId": "40962"
+        },
+        {
+          "name": "Kyren Williams",
+          "position": "RB",
+          "primaryPosition": "RB",
+          "nflTeam": "LAR",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/4Zm8cAtYPpfXJusJwXTSQg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08252025/34120.png",
+          "yahooPlayerId": "34120"
+        },
+        {
+          "name": "Konata Mumpfield",
+          "position": "WR",
+          "primaryPosition": "WR",
+          "nflTeam": "LAR",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/IQ73LpU3qlOGbLdLq0vf3w--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08192026/42035.2.png",
+          "yahooPlayerId": "42035"
+        },
+        {
+          "name": "Caleb Douglas",
+          "position": "WR",
+          "primaryPosition": "WR",
+          "nflTeam": "MIA",
+          "status": "Q",
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/drpU_fdv.iExZvFQnA9v1Q--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08192026/42697.2.png",
+          "yahooPlayerId": "42697"
+        },
+        {
+          "name": "Chig Okonkwo",
+          "position": "TE",
+          "primaryPosition": "TE",
+          "nflTeam": "WAS",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/NyDnkRfH0Fi898ttv7a5AQ--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08252026/34099.1.png",
+          "yahooPlayerId": "34099"
+        },
+        {
+          "name": "Tre Tucker",
+          "position": "W/R/T",
+          "primaryPosition": "WR",
+          "nflTeam": "LV",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/wg_NeTOTnqxCVac3AUfBGw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08192026/40114.2.png",
+          "yahooPlayerId": "40114"
+        },
+        {
+          "name": "Khalil Shakir",
+          "position": "BN",
+          "primaryPosition": "WR",
+          "nflTeam": "BUF",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/Fj2mXlA7NkAYE8UQ0ENHpQ--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08122026/34104.1.png",
+          "yahooPlayerId": "34104"
+        },
+        {
+          "name": "Trey McBride",
+          "position": "BN",
+          "primaryPosition": "TE",
+          "nflTeam": "ARI",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/QX9EaUKzZi_04dPcWOdP7A--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08052026/34010.1.png",
+          "yahooPlayerId": "34010"
+        },
+        {
+          "name": "Cam Skattebo",
+          "position": "BN",
+          "primaryPosition": "RB",
+          "nflTeam": "NYG",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/5C0WxNfiXvtIcIHk86i4EA--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08202026/41922.1.png",
+          "yahooPlayerId": "41922"
+        },
+        {
+          "name": "Brandon Aiyuk",
+          "position": "BN",
+          "primaryPosition": "WR",
+          "nflTeam": "WAS",
+          "status": "NA",
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/nTnOM7PAz7X7KFuRiQzVNw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/11252026/32695.1.png",
+          "yahooPlayerId": "32695"
+        },
+        {
+          "name": "Omar Cooper Jr.",
+          "position": "BN",
+          "primaryPosition": "WR",
+          "nflTeam": "NYJ",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/KJYrf8j1UF6JvDRQ.wXb4Q--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/09182026/42652.1.png",
+          "yahooPlayerId": "42652"
+        },
+        {
+          "name": "Kaytron Allen",
+          "position": "BN",
+          "primaryPosition": "RB",
+          "nflTeam": "MIA",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/h4utu1aGPFVrMsL2PrLxKg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/11192026/42809.4.png",
+          "yahooPlayerId": "42809"
+        },
+        {
+          "name": "A.J. Brown",
+          "position": "IR",
+          "primaryPosition": "WR",
+          "nflTeam": "NE",
+          "status": "IR",
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/Leb8ZAI2V3gAyK1JvopPMg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08192026/31883.1.png",
+          "yahooPlayerId": "31883"
+        },
+        {
+          "name": "Puka Nacua",
+          "position": "IR",
+          "primaryPosition": "WR",
+          "nflTeam": "LAR",
+          "status": "IR",
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/ScG6X1txLlmgHXWOsHYFzg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08192026/40168.2.png",
+          "yahooPlayerId": "40168"
+        },
+        {
+          "name": "Spencer Shrader",
+          "position": "K",
+          "primaryPosition": "K",
+          "nflTeam": "IND",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/pzI21uP6FhtQsAS.x2NLUA--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08142026/41499.1.png",
+          "yahooPlayerId": "41499"
+        },
+        {
+          "name": "Browns",
+          "position": "DEF",
+          "primaryPosition": "DEF",
+          "nflTeam": "CLE",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/lq/i/us/sp/v/nfl/teams/1/50x50w/cle.gif",
+          "yahooPlayerId": "100005"
+        }
+      ]
+    },
+    {
       "teamKey": "470.l.529714.t.2",
       "fantasyHelperTeamId": "2",
       "name": "Insane in the End Zone",
@@ -1331,10 +1304,10 @@
       "draftPosition": 2,
       "duesPaid": true,
       "rank": 9,
-      "wins": 4,
+      "wins": 5,
       "losses": 9,
       "ties": 0,
-      "pointsFor": 1705.1,
+      "pointsFor": 1836.58,
       "logoUrl": "https://s.yimg.com/ba/images/7f8ff9b8076d87f5ee33efab14526f87943b2a9d3a98415f35e978d69a8391bf.png",
       "waiverPriority": 2,
       "weeklyWins": 2,
@@ -1347,7 +1320,7 @@
           "position": "QB",
           "primaryPosition": "QB",
           "nflTeam": "CIN",
-          "status": "Q",
+          "status": null,
           "photoUrl": "https://s.yimg.com/iu/api/res/1.2/VnU.xoV9ZxUJeMYKyjssZg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08122026/32671.1.png",
           "yahooPlayerId": "32671"
         },
@@ -1392,7 +1365,7 @@
           "position": "TE",
           "primaryPosition": "TE",
           "nflTeam": "GB",
-          "status": null,
+          "status": "O",
           "photoUrl": "https://s.yimg.com/iu/api/res/1.2/2_S7FBVe7Hbf_HH2HcLn3g--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08142026/40102.3.png",
           "yahooPlayerId": "40102"
         },
@@ -1442,17 +1415,8 @@
           "yahooPlayerId": "31896"
         },
         {
-          "name": "Courtland Sutton",
-          "position": "BN",
-          "primaryPosition": "WR",
-          "nflTeam": "DEN",
-          "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/Q5hbrclpQZeVJXmHy3X_8w--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08132026/31010.1.png",
-          "yahooPlayerId": "31010"
-        },
-        {
           "name": "Denzel Boston",
-          "position": "IR",
+          "position": "BN",
           "primaryPosition": "WR",
           "nflTeam": "CLE",
           "status": "Q",
@@ -1460,13 +1424,13 @@
           "yahooPlayerId": "42661"
         },
         {
-          "name": "Harrison Butker",
+          "name": "Jake Bates",
           "position": "K",
           "primaryPosition": "K",
-          "nflTeam": "KC",
+          "nflTeam": "DET",
           "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/g6ka6HNX1pNj8nv3uCYYRA--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08192026/30346.png",
-          "yahooPlayerId": "30346"
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/uFwTZtDOyFLOqpXTnZARAQ--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08132026/40835.1.png",
+          "yahooPlayerId": "40835"
         },
         {
           "name": "Texans",
@@ -1488,24 +1452,24 @@
       "duesPaid": true,
       "rank": 10,
       "wins": 3,
-      "losses": 10,
+      "losses": 11,
       "ties": 0,
-      "pointsFor": 1550.36,
+      "pointsFor": 1679.34,
       "logoUrl": "https://s.yimg.com/ba/images/47a728c76719437ff23b6a4dab95bc55fde687a903eaa557108542cc251763dd.png",
-      "waiverPriority": 10,
+      "waiverPriority": 8,
       "weeklyWins": 0,
       "weeklyCash": 0,
       "placementCash": 0,
       "totalCash": 0,
       "roster": [
         {
-          "name": "Caleb Williams",
+          "name": "Bryce Young",
           "position": "QB",
           "primaryPosition": "QB",
-          "nflTeam": "CHI",
+          "nflTeam": "CAR",
           "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/bfYvPX2QyI.HTH.3UabvKg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08012025/40900.png",
-          "yahooPlayerId": "40900"
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/V9fTWlvMZ92ho7Eny6yU6A--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08062026/40029.1.png",
+          "yahooPlayerId": "40029"
         },
         {
           "name": "Bucky Irving",
@@ -1517,20 +1481,20 @@
           "yahooPlayerId": "40993"
         },
         {
-          "name": "Saquon Barkley",
+          "name": "Kyle Monangai",
           "position": "RB",
           "primaryPosition": "RB",
-          "nflTeam": "PHI",
+          "nflTeam": "CHI",
           "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/VXOmjaMBllUqGug6vTs48A--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08212026/30972.1.png",
-          "yahooPlayerId": "30972"
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/YUTcqEGrvr2pHk80c6HhWg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08122026/42025.1.png",
+          "yahooPlayerId": "42025"
         },
         {
           "name": "DeVonta Smith",
           "position": "WR",
           "primaryPosition": "WR",
           "nflTeam": "PHI",
-          "status": "Q",
+          "status": null,
           "photoUrl": "https://s.yimg.com/iu/api/res/1.2/0OsYYjR30ceCxcRp8cStbw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08212026/33398.1.png",
           "yahooPlayerId": "33398"
         },
@@ -1562,22 +1526,22 @@
           "yahooPlayerId": "41807"
         },
         {
-          "name": "Bryce Young",
+          "name": "Caleb Williams",
           "position": "BN",
           "primaryPosition": "QB",
-          "nflTeam": "CAR",
-          "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/V9fTWlvMZ92ho7Eny6yU6A--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08062026/40029.1.png",
-          "yahooPlayerId": "40029"
-        },
-        {
-          "name": "Kyle Monangai",
-          "position": "BN",
-          "primaryPosition": "RB",
           "nflTeam": "CHI",
           "status": null,
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/YUTcqEGrvr2pHk80c6HhWg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08122026/42025.1.png",
-          "yahooPlayerId": "42025"
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/bfYvPX2QyI.HTH.3UabvKg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08012025/40900.png",
+          "yahooPlayerId": "40900"
+        },
+        {
+          "name": "Saquon Barkley",
+          "position": "BN",
+          "primaryPosition": "RB",
+          "nflTeam": "PHI",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/VXOmjaMBllUqGug6vTs48A--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08212026/30972.1.png",
+          "yahooPlayerId": "30972"
         },
         {
           "name": "Rashee Rice",
@@ -1587,15 +1551,6 @@
           "status": null,
           "photoUrl": "https://s.yimg.com/iu/api/res/1.2/qY36psYIl_c63byOJeu4Rg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08192026/40084.png",
           "yahooPlayerId": "40084"
-        },
-        {
-          "name": "Tank Dell",
-          "position": "BN",
-          "primaryPosition": "WR",
-          "nflTeam": "HOU",
-          "status": "Q",
-          "photoUrl": "https://s.yimg.com/iu/api/res/1.2/W3sBTIYx4oYoZfg75QITrw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08142026/40097.2.png",
-          "yahooPlayerId": "40097"
         },
         {
           "name": "Jaylen Waddle",
@@ -1632,11 +1587,29 @@
           "status": null,
           "photoUrl": "https://s.yimg.com/lq/i/us/sp/v/nfl/teams/1/50x50w/oak.gif",
           "yahooPlayerId": "100013"
+        },
+        {
+          "name": "Eagles",
+          "position": "BN",
+          "primaryPosition": "DEF",
+          "nflTeam": "PHI",
+          "status": null,
+          "photoUrl": "https://s.yimg.com/lq/i/us/sp/v/nfl/teams/1/50x50w/phi.gif",
+          "yahooPlayerId": "100021"
         }
       ]
     }
   ],
   "weeklyWinners": [
+    {
+      "week": 14,
+      "teamId": "10",
+      "teamName": "49ers",
+      "manager": "ashok",
+      "score": 177.98,
+      "prize": 20,
+      "tied": false
+    },
     {
       "week": 13,
       "teamId": "1",
@@ -2889,70 +2862,106 @@
     ],
     "14": [
       {
-        "status": "midevent",
+        "status": "postevent",
         "teams": [
           {
             "teamId": "1",
             "name": "Nabers Gonna Nab",
-            "score": 0,
-            "projectedScore": 125.6
+            "score": 121.62,
+            "projectedScore": 130.42
           },
           {
             "teamId": "8",
             "name": "Steelers",
-            "score": 0,
-            "projectedScore": 121.94
+            "score": 153.08,
+            "projectedScore": 112.09
           }
         ]
       },
       {
-        "status": "midevent",
+        "status": "postevent",
         "teams": [
           {
             "teamId": "2",
             "name": "Insane in the End Zone",
-            "score": 0,
-            "projectedScore": 117.33
+            "score": 131.48,
+            "projectedScore": 114.19
           },
           {
             "teamId": "6",
             "name": "4th Down Sagar",
-            "score": 0,
-            "projectedScore": 105.41
+            "score": 105.08,
+            "projectedScore": 108.58
           }
         ]
       },
       {
-        "status": "midevent",
+        "status": "postevent",
         "teams": [
           {
             "teamId": "3",
             "name": "NJIGBA’S NIBBAS",
-            "score": 0,
-            "projectedScore": 112.09
+            "score": 155.44,
+            "projectedScore": 106.67
           },
           {
             "teamId": "5",
             "name": "Fly High Eagles",
-            "score": 0,
-            "projectedScore": 128.98
+            "score": 161.44,
+            "projectedScore": 139.13
           }
         ]
       },
       {
-        "status": "midevent",
+        "status": "postevent",
         "teams": [
           {
             "teamId": "4",
             "name": "Caleb’s Cookin’",
+            "score": 128.98,
+            "projectedScore": 133.31
+          },
+          {
+            "teamId": "10",
+            "name": "49ers",
+            "score": 177.98,
+            "projectedScore": 141.84
+          }
+        ]
+      },
+      {
+        "status": "postevent",
+        "teams": [
+          {
+            "teamId": "7",
+            "name": "Bear Claw",
+            "score": 139.76,
+            "projectedScore": 132.04
+          },
+          {
+            "teamId": "9",
+            "name": "Launch Play VJ",
+            "score": 114.76,
+            "projectedScore": 125.21
+          }
+        ]
+      }
+    ],
+    "15": [
+      {
+        "status": "midevent",
+        "teams": [
+          {
+            "teamId": "5",
+            "name": "Fly High Eagles",
             "score": 0,
-            "projectedScore": 126.88
+            "projectedScore": 126.01
           },
           {
             "teamId": "10",
             "name": "49ers",
             "score": 0,
-            "projectedScore": 136.68
+            "projectedScore": 145.48
           }
         ]
       },
@@ -2963,13 +2972,13 @@
             "teamId": "7",
             "name": "Bear Claw",
             "score": 0,
-            "projectedScore": 133.2
+            "projectedScore": 129.61
           },
           {
             "teamId": "9",
             "name": "Launch Play VJ",
             "score": 0,
-            "projectedScore": 111.77
+            "projectedScore": 128.82
           }
         ]
       }
